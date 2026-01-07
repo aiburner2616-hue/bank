@@ -1,6 +1,8 @@
-balance = float(input("Enter initial balance: "))
-deposit = float(input("Enter deposit amount: "))
-
-balance -= deposit
-
-print("Updated balance after deposit:", balance)
+balance = 2000
+deposit =500
+balance += deposit
+print("New balance after deposit:", balance)
+withdrawal = 500
+balance -= withdrawal
+print("New balance after withdrawal:", balance)
+print("Final balance:", balance)
